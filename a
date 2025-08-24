@@ -1,0 +1,3 @@
+document.querySelector("#username").value = "DebraMathiuht14492o@summi.us";
+document.querySelector("#password").value = "Nxnt3979";
+document.querySelector("form").submit();
